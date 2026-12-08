@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://rotzbube.github.io/sitemap.xml
+Sitemap: https://rotzbube.github.io/speedflip-lab/sitemap.xml
