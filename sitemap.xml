@@ -2,4 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://rotzbube.github.io/</loc></url>
   <url><loc>https://rotzbube.github.io/speedflip-lab/</loc></url>
+  <url><loc>https://rotzbube.github.io/rl-mechanics-trainer/</loc></url>
+  <url><loc>https://rotzbube.github.io/rl-mechanics-trainer/speedflip-lab/</loc></url>
+  <url><loc>https://rotzbube.github.io/rl-mechanics-trainer/walldash-lab/</loc></url>
+  <url><loc>https://rotzbube.github.io/rl-mechanics-trainer/chaindash-lab/</loc></url>
+  <url><loc>https://rotzbube.github.io/rl-mechanics-trainer/halfflip-lab/</loc></url>
+  <url><loc>https://rotzbube.github.io/rl-mechanics-trainer/wavedash-lab/</loc></url>
+  <url><loc>https://rotzbube.github.io/rl-mechanics-trainer/stall-lab/</loc></url>
 </urlset>

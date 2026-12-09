@@ -6,7 +6,8 @@ Personal developer landing page for independent tools, projects and experiments.
 
 ## Featured projects
 
-- [Speedflip Lab](https://rotzbube.github.io/speedflip-lab/) ([repository](https://github.com/Rotzbube/speedflip-lab))
+- [RL Mechanics Lab](https://rotzbube.github.io/rl-mechanics-trainer/) ([repository](https://github.com/Rotzbube/rl-mechanics-trainer)) — active project with six Rocket League training labs.
+- [Speedflip Lab](https://rotzbube.github.io/speedflip-lab/) ([repository](https://github.com/Rotzbube/speedflip-lab)) — outdated original version; development continues in RL Mechanics Lab.
 
 [GitHub profile](https://github.com/Rotzbube) · [Ko-fi](https://ko-fi.com/rotzbubedev)
 
